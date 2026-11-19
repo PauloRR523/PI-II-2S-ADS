@@ -65,3 +65,12 @@ O arquivo `.gitignore` está configurado para impedir seu versionamento.
 ---
 
 Projeto desenvolvido para a Faculdade de Tecnologia de Americana - SP | FATEC.
+
+## Equipe
+ 
+| Integrante | Responsabilidades |
+|---|---|
+| Gabriel | Estilização das páginas da área administrativa |
+| Mayne | Estilização das páginas públicas, atualização no site e textos do site |
+| Paulo | Código HTML e PHP das páginas, banco de dados e publicação do site |
+| Camila | Código HTML e PHP das páginas, em parceria com Paulo, até trancar a disciplina |
